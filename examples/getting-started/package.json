@@ -9,13 +9,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@bloombug/money": "5.1.1",
+    "@bloombug/money": "5.1.2",
     "@bloombug/react-money": "file:../..",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "6.3.1",
-    "vite": "8.4.2"
+    "@vitejs/plugin-react": "6.4.0",
+    "vite": "8.4.5"
   }
 }
